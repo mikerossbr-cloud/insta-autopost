@@ -1,0 +1,12 @@
+{
+  "scheduled_at": "2026-12-07T15:00:00-03:00",
+  "type": "image",
+  "media": [
+    "01.jpg"
+  ],
+  "caption": "You chose the Leads objective. Meta delivered leads. You wanted customers — but nobody asked the system for those.\n\nThe algorithm is extremely good at one thing: finding more of whatever you told it counts. Tell it a form submission counts, and it goes looking for the people most likely to submit forms. Those are not the people most likely to pay you.\n\nThe fix is to send the real outcome back to Meta, so it learns from money instead of from clicks.\n\n→ Install the Conversions API, not just the pixel\n→ Send back the event that matters: booked, quoted, sold — with the value\n→ Then optimize for that event instead of for Leads\n\nUntil you do, you’re asking a machine to optimize blind and then blaming it for the result.\n\nThis is also why the agency reports look great while your bank account doesn’t. Two different scoreboards.\n\nFree 20-minute audit in bio.\n\n#facebookads #metaads #conversionsapi #paidsocial #leadgeneration #localbusiness #smallbusinessmarketing #digitalmarketing #marketingstrategy #analytics",
+  "contas": [
+    "davismkt"
+  ],
+  "status": "agendado"
+}
