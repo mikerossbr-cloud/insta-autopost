@@ -9,5 +9,13 @@
     "lara.vassc"
   ],
   "ia": true,
-  "status": "publicando"
+  "status": "publicado",
+  "resultado": {
+    "lara.vassc": {
+      "status": "publicado",
+      "instagram_media_id": "18186128692426377",
+      "published_at": "2026-12-09T22:04:25.049967+00:00"
+    }
+  },
+  "published_at": "2026-12-09T22:02:10.964030+00:00"
 }
