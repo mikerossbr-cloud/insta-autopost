@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-14T12:30:00-03:00",
   "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "day off é isso",
-  "contas": ["lara.vassc"],
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "day off = cozinhar e torcer pra dar certo 😅",
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
   "status": "agendado"
 }

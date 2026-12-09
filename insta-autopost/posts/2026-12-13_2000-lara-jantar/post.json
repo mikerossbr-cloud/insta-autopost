@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-13T20:00:00-03:00",
   "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "jantarzinho de domingo",
-  "contas": ["lara.vassc"],
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "domingo é dia de comer bem e não pensar na segunda 🍝",
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
   "status": "agendado"
 }

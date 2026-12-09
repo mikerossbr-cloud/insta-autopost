@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-15T18:30:00-03:00",
   "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "dando uma volta",
-  "contas": ["lara.vassc"],
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "saí pra comprar uma coisa e voltei com três 🙃",
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
   "status": "agendado"
 }

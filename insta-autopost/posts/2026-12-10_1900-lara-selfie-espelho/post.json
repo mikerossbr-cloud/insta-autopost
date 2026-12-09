@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-10T19:00:00-03:00",
   "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "dia de ficar em casa",
-  "contas": ["lara.vassc"],
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "hoje não saio de casa nem se me pagarem 😴",
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
   "status": "agendado"
 }

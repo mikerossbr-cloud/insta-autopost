@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-11T15:00:00-03:00",
   "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "indo malhar 🖤",
-  "contas": ["lara.vassc"],
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "fingindo que vou malhar todo dia agora 🖤",
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
   "status": "agendado"
 }
