@@ -1,0 +1,9 @@
+{
+  "scheduled_at": "2026-12-12T18:00:00-03:00",
+  "type": "image",
+  "media": ["foto.jpg"],
+  "caption": "sábado de céu azul",
+  "contas": ["lara.vassc"],
+  "ia": true,
+  "status": "agendado"
+}
