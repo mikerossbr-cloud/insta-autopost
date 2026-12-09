@@ -7,5 +7,16 @@
   "contas": [
     "lara.vassc"
   ],
-  "status": "publicando"
+  "status": "publicado",
+  "resultado": {
+    "lara.vassc": {
+      "status": "publicado",
+      "instagram_media_id": "18136269388697426",
+      "published_at": "2026-12-09T20:07:01.073119+00:00",
+      "stories_publicados": [
+        "18136269388697426"
+      ]
+    }
+  },
+  "published_at": "2026-12-09T20:06:23.337376+00:00"
 }
