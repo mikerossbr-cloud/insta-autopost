@@ -10,5 +10,9 @@
   "davismkt": {
     "secret": "IG_TOKEN_DAVISMKT",
     "padrao": false
+  },
+  "lara.vassc": {
+    "secret": "IG_TOKEN_LARAVASSC",
+    "padrao": false
   }
 }
