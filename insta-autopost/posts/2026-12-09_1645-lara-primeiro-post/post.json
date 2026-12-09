@@ -1,0 +1,9 @@
+{
+  "scheduled_at": "2026-12-09T16:45:00-03:00",
+  "type": "image",
+  "media": ["foto.jpg"],
+  "caption": "primeiro post, oi 🤍",
+  "contas": ["lara.vassc"],
+  "ia": true,
+  "status": "agendado"
+}
