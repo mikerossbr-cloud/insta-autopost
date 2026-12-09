@@ -71,9 +71,21 @@ class InstagramAPI:
             time.sleep(POLL_SECONDS)
         raise RuntimeError("Tempo esgotado esperando o Instagram processar a mídia")
 
+    def create_container(self, **params):
+        """Cria o container. Se a API recusar o rótulo de IA (is_ai_generated),
+        tenta de novo sem ele para não perder o post, e avisa no log."""
+        try:
+            return self.call("POST", "me/media", **params)["id"]
+        except RuntimeError as e:
+            if "is_ai_generated" in params and "(400)" in str(e):
+                print(f"  aviso: API recusou o rótulo de IA, publicando sem ele: {e}")
+                params.pop("is_ai_generated")
+                return self.call("POST", "me/media", **params)["id"]
+            raise
+
     def create_item(self, url: str, is_video: bool, **extra):
         key = "video_url" if is_video else "image_url"
-        cid = self.call("POST", "me/media", **{key: url}, **extra)["id"]
+        cid = self.create_container(**{key: url}, **extra)
         self.wait_ready(cid)
         return cid
 
@@ -121,14 +133,16 @@ def publish(api: InstagramAPI, post_dir: Path, post: dict, feitos=None) -> str:
     files = post["media"]
     caption = post.get("caption", "")
     kind = post_kind(post)
+    # "ia": true no post.json liga o rótulo "Feito com IA" (não vale para stories)
+    ia = {"is_ai_generated": "true"} if post.get("ia") else {}
 
     if kind == "story":
         return publish_stories(api, post_dir, files, feitos if feitos is not None else [])
     if kind == "image":
-        cid = api.create_item(media_url(post_dir, files[0]), False, caption=caption)
+        cid = api.create_item(media_url(post_dir, files[0]), False, caption=caption, **ia)
     elif kind == "reel":
         cid = api.create_item(media_url(post_dir, files[0]), True,
-                              media_type="REELS", caption=caption)
+                              media_type="REELS", caption=caption, **ia)
     elif kind == "carousel":
         if not 2 <= len(files) <= 10:
             raise ValueError("Carrossel precisa de 2 a 10 arquivos")
@@ -139,8 +153,8 @@ def publish(api: InstagramAPI, post_dir: Path, post: dict, feitos=None) -> str:
             if is_video:
                 extra["media_type"] = "VIDEO"
             children.append(api.create_item(media_url(post_dir, f), is_video, **extra))
-        cid = api.call("POST", "me/media", media_type="CAROUSEL",
-                       children=",".join(children), caption=caption)["id"]
+        cid = api.create_container(media_type="CAROUSEL",
+                                   children=",".join(children), caption=caption, **ia)
         api.wait_ready(cid)
     else:
         raise ValueError(f"Tipo de post desconhecido: {kind}")
