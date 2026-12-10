@@ -1,0 +1,34 @@
+# Robô do Davi
+name: Relógio (dispara a publicação a cada 30 min)
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */4 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: relogio
+  cancel-in-progress: false
+
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Disparar a publicação a cada 30 min
+        run: |
+          for i in $(seq 1 11); do
+            echo "Rodada $i: $(date -u +%H:%M) UTC"
+            gh workflow run publicar.yml --ref main || echo "falhou ao disparar, tento na próxima"
+            sleep 1800
+          done
+      - name: Religar o relógio
+        if: always()
+        run: gh workflow run relogio.yml --ref main
