@@ -18,5 +18,12 @@
   "contas": [
     "davismkt"
   ],
-  "status": "publicando"
+  "status": "erro",
+  "resultado": {
+    "davismkt": {
+      "status": "erro",
+      "error": "Carrossel precisa de 2 a 10 arquivos"
+    }
+  },
+  "error": "@davismkt: Carrossel precisa de 2 a 10 arquivos"
 }
