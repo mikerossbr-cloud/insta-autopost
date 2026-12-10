@@ -1,7 +1,11 @@
 {
   "scheduled_at": "2026-12-10T08:00:00-03:00",
   "type": "story",
-  "media": ["story1.jpg"],
-  "contas": ["lara.vassc"],
-  "status": "agendado"
+  "media": [
+    "story1.jpg"
+  ],
+  "contas": [
+    "lara.vassc"
+  ],
+  "status": "publicando"
 }
