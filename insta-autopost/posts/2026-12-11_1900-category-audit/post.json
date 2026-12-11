@@ -8,5 +8,13 @@
   "contas": [
     "davismkt"
   ],
-  "status": "publicando"
+  "status": "publicado",
+  "resultado": {
+    "davismkt": {
+      "status": "publicado",
+      "instagram_media_id": "18354208264249434",
+      "published_at": "2026-12-11T22:27:48.364177+00:00"
+    }
+  },
+  "published_at": "2026-12-11T22:26:54.533067+00:00"
 }
