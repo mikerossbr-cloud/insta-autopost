@@ -1,0 +1,13 @@
+{
+  "scheduled_at": "2027-01-05T08:30:00-03:00",
+  "type": "image",
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "bora 💪",
+  "contas": [
+    "lara.vassc"
+  ],
+  "ia": true,
+  "status": "agendado"
+}
