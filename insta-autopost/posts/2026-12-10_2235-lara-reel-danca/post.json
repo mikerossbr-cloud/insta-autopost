@@ -9,5 +9,12 @@
     "lara.vassc"
   ],
   "ia": true,
-  "status": "publicando"
+  "status": "erro",
+  "resultado": {
+    "lara.vassc": {
+      "status": "erro",
+      "error": "Processamento da mídia falhou: ERROR"
+    }
+  },
+  "error": "@lara.vassc: Processamento da mídia falhou: ERROR"
 }
