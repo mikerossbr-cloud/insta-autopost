@@ -7,11 +7,16 @@
   "contas": [
     "lara.vassc"
   ],
-  "status": "publicando",
+  "status": "publicado",
   "resultado": {
     "lara.vassc": {
-      "status": "erro",
-      "error": "Erro da API (400): {'error': {'message': 'Only photo or video can be accepted as media type.', 'type': 'OAuthException', 'code': 9004, 'error_subcode': 2207052, 'is_transient': False, 'error_user_title': \"Media download has failed. The media URI doesn't meet our requirements.\", 'error_user_msg': 'The media could not be fetched from this URI: https://mikerossbr-cloud.github.io/insta-autopost/insta-autopost/posts/2026-12-10_1830-lara-story-pos-treino/story.jpg.Please check the limitations section "
+      "status": "publicado",
+      "instagram_media_id": "18118365410151298",
+      "published_at": "2026-12-11T01:41:35.665697+00:00",
+      "stories_publicados": [
+        "18118365410151298"
+      ]
     }
-  }
+  },
+  "published_at": "2026-12-11T01:41:19.780155+00:00"
 }
