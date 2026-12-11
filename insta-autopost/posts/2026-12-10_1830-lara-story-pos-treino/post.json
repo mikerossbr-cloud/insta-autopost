@@ -7,7 +7,7 @@
   "contas": [
     "lara.vassc"
   ],
-  "status": "agendado",
+  "status": "publicando",
   "resultado": {
     "lara.vassc": {
       "status": "erro",
