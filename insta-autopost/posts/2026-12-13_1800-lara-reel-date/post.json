@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-13T18:00:00-03:00",
   "type": "reel",
-  "media": ["reel.mp4"],
+  "media": [
+    "reel.mp4"
+  ],
   "caption": "preto ou vermelho?",
-  "contas": ["lara.vassc"],
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
-  "status": "agendado"
+  "status": "pausado"
 }
