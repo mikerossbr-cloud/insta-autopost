@@ -9,7 +9,7 @@
     "lara.vassc"
   ],
   "ia": true,
-  "status": "agendado",
+  "status": "publicando",
   "resultado": {
     "lara.vassc": {
       "status": "erro",
