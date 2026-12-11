@@ -1,9 +1,0 @@
-{
-  "scheduled_at": "2026-12-16T18:30:00-03:00",
-  "type": "image",
-  "media": ["foto.jpg"],
-  "caption": "dia de praia 🌊",
-  "contas": ["lara.vassc"],
-  "ia": true,
-  "status": "agendado"
-}

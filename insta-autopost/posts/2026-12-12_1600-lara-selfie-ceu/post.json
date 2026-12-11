@@ -1,0 +1,13 @@
+{
+  "scheduled_at": "2026-12-12T16:00:00-03:00",
+  "type": "image",
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "sábado ☁️",
+  "contas": [
+    "lara.vassc"
+  ],
+  "ia": true,
+  "status": "agendado"
+}
