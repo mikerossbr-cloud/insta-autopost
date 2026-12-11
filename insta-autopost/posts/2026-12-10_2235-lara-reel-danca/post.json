@@ -9,12 +9,11 @@
     "lara.vassc"
   ],
   "ia": true,
-  "status": "erro",
+  "status": "agendado",
   "resultado": {
     "lara.vassc": {
       "status": "erro",
       "error": "Processamento da mídia falhou: ERROR"
     }
-  },
-  "error": "@lara.vassc: Processamento da mídia falhou: ERROR"
+  }
 }
