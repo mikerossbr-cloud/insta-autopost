@@ -9,11 +9,13 @@
     "lara.vassc"
   ],
   "ia": true,
-  "status": "publicando",
+  "status": "publicado",
   "resultado": {
     "lara.vassc": {
-      "status": "erro",
-      "error": "Processamento da mídia falhou: ERROR"
+      "status": "publicado",
+      "instagram_media_id": "18039514556850824",
+      "published_at": "2026-12-11T01:56:17.734941+00:00"
     }
-  }
+  },
+  "published_at": "2026-12-11T01:55:44.295334+00:00"
 }
