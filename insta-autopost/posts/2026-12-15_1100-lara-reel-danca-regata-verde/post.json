@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-24T14:00:00-03:00",
+  "scheduled_at": "2026-12-15T11:00:00-03:00",
   "type": "reel",
   "media": ["reel.mp4"],
-  "caption": "aquecimento natalino 🎄",
+  "caption": "bom dia 💃",
   "contas": ["lara.vassc"],
   "ia": true,
   "status": "agendado"

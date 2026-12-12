@@ -1,8 +1,8 @@
 {
-  "scheduled_at": "2026-12-25T16:00:00-03:00",
+  "scheduled_at": "2026-12-14T18:00:00-03:00",
   "type": "reel",
   "media": ["reel.mp4"],
-  "caption": "digerindo a ceia 💃",
+  "caption": "segundou 💃",
   "contas": ["lara.vassc"],
   "ia": true,
   "status": "agendado"
