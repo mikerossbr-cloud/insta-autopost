@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lara Vasconcelos</title>
+<meta name="description" content="mineira em sp / fisioterapia 🤍">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Lara Vasconcelos">
+<meta property="og:description" content="mineira em sp / fisioterapia 🤍">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#f6f1ec">
+<style>
+  :root { --bg:#f6f1ec; --ink:#1f1b18; --soft:#8a817a; --card:#fff; --line:#e9e2dc; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;
+         background:var(--bg); color:var(--ink); min-height:100vh; display:flex; justify-content:center;
+         -webkit-font-smoothing:antialiased; }
+  main { width:100%; max-width:420px; padding:48px 20px 28px; text-align:center; }
+  .foto { width:108px; height:108px; border-radius:50%; object-fit:cover; border:3px solid #fff;
+          box-shadow:0 6px 24px rgba(0,0,0,.08); }
+  h1 { font-size:21px; font-weight:600; margin-top:14px; letter-spacing:-.2px; }
+  .bio { color:var(--soft); font-size:15px; margin-top:4px; }
+  .links { margin-top:28px; display:flex; flex-direction:column; gap:12px; }
+  a.btn { display:flex; align-items:center; gap:14px; text-decoration:none; color:var(--ink);
+          background:var(--card); border:1px solid var(--line); border-radius:18px; padding:15px 18px;
+          text-align:left; transition:transform .12s; }
+  a.btn:active { transform:scale(.98); }
+  a.btn .ic { font-size:22px; width:28px; text-align:center; flex-shrink:0; }
+  a.btn b { display:block; font-size:16px; font-weight:600; }
+  a.btn small { display:block; font-size:13px; color:var(--soft); margin-top:2px; }
+  a.btn.top { background:#229ED9; border-color:#229ED9; color:#fff; padding:20px 18px;
+              box-shadow:0 8px 24px rgba(34,158,217,.28); }
+  a.btn.top small { color:rgba(255,255,255,.88); }
+  a.btn.top .tag { margin-left:auto; font-size:11px; font-weight:600; background:rgba(255,255,255,.22);
+                   padding:4px 8px; border-radius:99px; white-space:nowrap; }
+  .redes { display:flex; justify-content:center; gap:12px; margin-top:22px; }
+  .redes a { display:flex; align-items:center; gap:7px; text-decoration:none; color:var(--ink); font-size:14px;
+             background:var(--card); border:1px solid var(--line); border-radius:99px; padding:9px 16px; }
+  .redes svg { width:17px; height:17px; }
+  footer { margin-top:34px; font-size:11.5px; color:var(--soft); line-height:1.6; }
+</style>
+</head>
+<body>
+<main>
+  <img class="foto" src="foto.jpg" alt="Lara">
+  <h1>Lara Vasconcelos</h1>
+  <p class="bio">mineira em sp / fisioterapia 🤍</p>
+
+  <div class="links">
+    <a class="btn top" data-k="telegram" href="LINK_TELEGRAM" target="_blank" rel="noopener">
+      <span class="ic">✈️</span>
+      <span><b>meu telegram</b><small>é lá que eu posto as coisas pros mais íntimos 🤫</small></span>
+      <span class="tag">entra aqui</span>
+    </a>
+    <a class="btn" data-k="privacy" href="LINK_PRIVACY" target="_blank" rel="noopener">
+      <span class="ic">🔒</span>
+      <span><b>Privacy</b><small>meu cantinho exclusivo 🇧🇷</small></span>
+    </a>
+    <a class="btn" data-k="fanvue" href="LINK_FANVUE" target="_blank" rel="noopener">
+      <span class="ic">🌎</span>
+      <span><b>Fanvue</b><small>exclusive content (worldwide)</small></span>
+    </a>
+  </div>
+
+  <div class="redes">
+    <a data-k="instagram" href="https://www.instagram.com/lara.vassc/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>instagram</a>
+    <a data-k="tiktok" href="https://www.tiktok.com/@lara.vassc" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg>tiktok</a>
+  </div>
+
+  <footer>perfil criado com inteligência artificial ✨<br>conteúdo exclusivo para maiores de 18 anos</footer>
+</main>
+<script>
+  // Contagem de cliques (GoatCounter, grátis). Fica desligada enquanto GC estiver vazio.
+  var GC = "";
+  if (GC) {
+    var s = document.createElement("script");
+    s.async = true; s.src = "https://gc.zgo.at/count.js";
+    s.setAttribute("data-goatcounter", "https://" + GC + ".goatcounter.com/count");
+    document.head.appendChild(s);
+    document.querySelectorAll("a[data-k]").forEach(function (a) {
+      a.addEventListener("click", function () {
+        if (window.goatcounter && goatcounter.count)
+          goatcounter.count({ path: "clique-" + a.dataset.k, title: a.dataset.k, event: true });
+      });
+    });
+  }
+</script>
+</body>
+</html>
