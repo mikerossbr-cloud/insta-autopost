@@ -7,5 +7,12 @@
   "contas": [
     "lara.vassc"
   ],
-  "status": "publicando"
+  "status": "erro",
+  "resultado": {
+    "lara.vassc": {
+      "status": "erro",
+      "error": "Erro da API (400): {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ASXzz9_Sbs08le5OXUpxgR6'}}"
+    }
+  },
+  "error": "@lara.vassc: Erro da API (400): {'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ASXzz9_Sbs08le5OXUpxgR6'}}"
 }
