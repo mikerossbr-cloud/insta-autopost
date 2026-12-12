@@ -1,0 +1,13 @@
+{
+  "scheduled_at": "2026-12-21T09:30:00-03:00",
+  "type": "image",
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "pós treino 🥤",
+  "contas": [
+    "lara.vassc"
+  ],
+  "ia": true,
+  "status": "agendado"
+}

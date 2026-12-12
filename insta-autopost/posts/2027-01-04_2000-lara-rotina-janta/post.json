@@ -1,0 +1,13 @@
+{
+  "scheduled_at": "2027-01-04T20:00:00-03:00",
+  "type": "image",
+  "media": [
+    "foto.jpg"
+  ],
+  "caption": "janta 🍳",
+  "contas": [
+    "lara.vassc"
+  ],
+  "ia": true,
+  "status": "agendado"
+}
