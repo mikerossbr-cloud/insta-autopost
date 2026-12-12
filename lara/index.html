@@ -48,7 +48,7 @@
   <p class="bio">mineira em sp / fisioterapia 🤍</p>
 
   <div class="links">
-    <a class="btn top" data-k="telegram" href="LINK_TELEGRAM" target="_blank" rel="noopener">
+    <a class="btn top" data-k="telegram" href="https://t.me/laravass" target="_blank" rel="noopener">
       <span class="ic">✈️</span>
       <span><b>meu telegram</b><small>é lá que eu posto as coisas pros mais íntimos 🤫</small></span>
       <span class="tag">entra aqui</span>
@@ -73,6 +73,8 @@
   <footer>perfil criado com inteligência artificial ✨<br>conteúdo exclusivo para maiores de 18 anos</footer>
 </main>
 <script>
+  // Esconde botões sem link ainda
+  document.querySelectorAll('a[href^="LINK_"]').forEach(function (a) { a.remove(); });
   // Contagem de cliques (GoatCounter, grátis). Fica desligada enquanto GC estiver vazio.
   var GC = "";
   if (GC) {
