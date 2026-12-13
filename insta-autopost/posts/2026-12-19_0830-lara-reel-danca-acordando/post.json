@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-19T08:30:00-03:00",
   "type": "reel",
-  "media": ["reel.mp4"],
+  "media": [
+    "reel.mp4"
+  ],
   "caption": "sabadou 🤍",
-  "contas": ["lara.vassc"],
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
-  "status": "agendado"
+  "status": "migrado-mlabs"
 }

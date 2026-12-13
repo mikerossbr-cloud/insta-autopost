@@ -1,9 +1,13 @@
 {
   "scheduled_at": "2026-12-15T11:00:00-03:00",
   "type": "reel",
-  "media": ["reel.mp4"],
+  "media": [
+    "reel.mp4"
+  ],
   "caption": "bom dia 💃",
-  "contas": ["lara.vassc"],
+  "contas": [
+    "lara.vassc"
+  ],
   "ia": true,
-  "status": "agendado"
+  "status": "migrado-mlabs"
 }

@@ -1,7 +1,11 @@
 {
   "scheduled_at": "2027-01-06T19:00:00-03:00",
   "type": "story",
-  "media": ["story.jpg"],
-  "contas": ["lara.vassc"],
-  "status": "agendado"
+  "media": [
+    "story.jpg"
+  ],
+  "contas": [
+    "lara.vassc"
+  ],
+  "status": "migrado-mlabs"
 }
