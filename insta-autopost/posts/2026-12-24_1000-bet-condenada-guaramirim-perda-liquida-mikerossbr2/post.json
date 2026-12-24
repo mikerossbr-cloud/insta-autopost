@@ -13,11 +13,13 @@
     "slide06.jpg"
   ],
   "caption": "ELE TINHA PARADO DE APOSTAR. A BET MANDOU R$ 250 DE CRÉDITO GRÁTIS.\n\nA Justiça de Santa Catarina condenou uma plataforma de apostas a ressarcir um morador de Guaramirim. Os detalhes explicam o porquê.\n\nEle tinha ficado um período afastado. A plataforma continuou mandando promoções e ofereceu créditos grátis de R$ 250 e R$ 300 para trazê-lo de volta. A conta dele tinha classificação comercial \"Gold\" e recebia ofertas direcionadas.\n\nEle voltou em abril. Em 63 dias fez 531 apostas e movimentou R$ 72,7 mil. Numa única jogada, apostou R$ 7 mil e perdeu tudo. Chegou a fazer empréstimos para continuar.\n\nA defesa da empresa foi a de sempre: que não sabia da condição dele e que oferecia ferramentas de limite e autobloqueio.\n\nO juízo não aceitou. Entendeu que a plataforma não pode esperar o apostador reconhecer o próprio problema e pedir ajuda — ela tem o dever de monitorar o comportamento e agir diante dos sinais. E a empresa não apresentou nenhum registro de alerta, de limite ou de monitoramento.\n\nAGORA A PARTE QUE QUASE TODA MANCHETE ERRA:\n\nA condenação não foi de R$ 72,7 mil. Foi de R$ 13.040,85.\n\nR$ 72,7 mil é o que ele MOVIMENTOU — tudo que passou pela conta, incluindo o que ganhou e reapostou. R$ 13.040,85 é a PERDA LÍQUIDA: o que entrou menos o que voltou pra ele.\n\nÉ esse segundo número que a Justiça manda devolver. Sempre.\n\nPor isso eu insisto nesse ponto quando alguém me chama dizendo \"movimentei meio milhão\". Movimentar não é perder. O que decide se o caso é viável é a perda líquida, e ela quase sempre é bem menor que o número que assusta no extrato.\n\nÉ decisão de primeira instância e cabe recurso. Mas os detalhes do caso (promoção para quem tinha parado, conta \"Gold\", zero registro de monitoramento) são exatamente o que sustenta uma ação.\n\nPerdeu acima de R$ 100 mil líquidos em casa legalizada, de 2024 pra cá? Me chama na DM. Calculo o número real do seu caso de graça. Sem nada antecipado, só em caso de êxito.\n\n#bets #ludopatia #apostas #direitodoconsumidor",
-  "status": "publicando",
+  "status": "publicado",
   "resultado": {
     "mikerossbr2": {
-      "status": "erro",
-      "error": "Erro da API (400): {'error': {'message': 'The caption was too long.', 'type': 'OAuthException', 'code': 36004, 'error_subcode': 2207010, 'is_transient': False, 'error_user_title': 'Caption Too Long', 'error_user_msg': 'The submitted caption was 2,226 characters long. The maximum number of characters permitted for a caption is 2,200. Please submit media with a shorter caption.', 'fbtrace_id': 'A4v23hHcC0V6R-Ix7tyduyj'}}"
+      "status": "publicado",
+      "instagram_media_id": "18136555528839026",
+      "published_at": "2026-12-24T13:22:56.870152+00:00"
     }
-  }
+  },
+  "published_at": "2026-12-24T13:21:47.896263+00:00"
 }
